@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there, I'm Hiruni Pramodini 👋
 
-<!--
-**HiruniPramodini/HiruniPramodini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Student | Aspiring Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I’m currently a student passionate about exploring the world of programming and building cool things. Whether it’s Python scripts, C projects, or Java applications, I love tackling challenges and learning something new every day.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Skills
+
+- **Python**: My go-to language for rapid prototyping, scripting, and data tasks.
+- **C**: Where I learned the power of memory management and low-level programming.
+- **Java**: Strong OOP foundations and love for building scalable applications.
+
+---
+
+## 🌟 Favorite Projects
+
+I’m always eager to contribute and improve my skills. Check out my repositories to see what I’ve been working on lately!
+
+---
+
+## 📫 Find Me Online
+
+- [LinkedIn](https://www.linkedin.com/in/hiruni-pramodini-980127338/)
+
+---
+
+## ✨ Fun Fact
+
+> “Once fixed a bug by accident… now I investigate every happy accident.”
+
+---
+
+Thanks for stopping by! Feel free to connect or check out my work. Let’s build something amazing together!
